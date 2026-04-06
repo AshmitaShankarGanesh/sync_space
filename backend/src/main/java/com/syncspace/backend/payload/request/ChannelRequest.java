@@ -1,0 +1,13 @@
+package com.syncspace.backend.payload.request;
+
+import jakarta.validation.constraints.NotBlank;
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+public class ChannelRequest {
+    @NotBlank
+    private String name;
+    private String description;
+}

@@ -1,0 +1,18 @@
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    162   0    111 100     51   1169    537                              0100    162   0    111 100     51   1163    534                              0100    162   0    111 100     51   1159    532                              0
+HTTP/1.1 500 
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Tue, 31 Mar 2026 16:06:21 GMT
+Connection: close
+
+{"timestamp":"2026-03-31T16:06:21.788Z","status":500,"error":"Internal Server Error","path":"/api/auth/signin"}
